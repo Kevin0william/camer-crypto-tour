@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cameroun Crypto Tour 2026 - Événement officiel de crypto-monnaies et blockchain">
+    <title>Cameroun Crypto Tour 2026 - Réservez votre billet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-cyan: #00D9D9;
+            --primary-blue: #0066FF;
+            --primary-dark-blue: #0033CC;
+            --primary-violet: #5500FF;
+            --neutral-dark: #0a0e27;
+            --neutral-light: #f5f7fa;
+            --text-dark: #1a1a2e;
+            --text-light: #ffffff;
+            --accent-green: #00d4aa;
+            --accent-orange: #ff6b35;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-dark);
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, var(--neutral-dark) 0%, #1a1a3e 100%);
+            color: var(--text-light);
+            padding: 1rem 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 20px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-violet));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--primary-cyan);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--text-light);
+            border-radius: 3px;
+            transition: 0.3s;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                position: absolute;
+                top: 60px;
+                left: 0;
+                right: 0;
+                background: linear-gradient(135deg, var(--neutral-dark) 0%, #1a1a3e 100%);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1rem;
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s;
+            }
+
+            nav.active {
+                max-height: 500px;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--neutral-dark) 0%, #1a1a3e 100%);
+            color: var(--text-light);
+            padding: 6rem 20px;
+            text-align: center;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-violet));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: slideDown 0.8s ease;
+        }
+
+        .hero-tagline {
+            font-size: 1.3rem;
+            color: var(--primary-cyan);
+            margin-bottom: 2rem;
+            animation: slideUp 0.8s ease;
+        }
+
+        .hero-dates {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: #aaa;
+        }
+
+        .cities-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+
+        .city-badge {
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-violet));
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
+            color: var(--neutral-dark);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 217, 217, 0.3);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-violet));
+            color: var(--text-light);
+        }
+
+        .btn-secondary:hover {
+            box-shadow: 0 10px 30px rgba(85, 0, 255, 0.3);
+        }
+
+        section {
+            padding: 4rem 20px;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: var(--text-dark);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            color: #555;
+        }
+
+        .themes-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .theme-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: #f0f0f0;
+            border-radius: 8px;
+        }
+
+        .theme-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .about-image {
+            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
+            border-radius: 15px;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+
+        .cities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .city-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .city-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 102, 255, 0.2);
+        }
+
+        .city-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 4rem;
+        }
+
+        .city-card-content {
+            padding: 2rem;
+        }
+
+        .city-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .city-card p {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .city-date {
+            background: #f0f0f0;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .gallery-preview {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .gallery-thumb {
+            width: 100%;
+            height: 80px;
+            background: linear-gradient(135deg, #00d4aa, #0066FF);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .gallery-thumb:hover {
+            transform: scale(1.05);
+        }
+
+        .tickets-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .ticket-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2.5rem;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .ticket-card.vip {
+            border: 2px solid var(--primary-cyan);
+            transform: scale(1.05);
+        }
+
+        .ticket-card:hover {
+            box-shadow: 0 15px 40px rgba(0, 102, 255, 0.2);
+        }
+
+        .vip-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-violet));
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.8rem;
+        }
+
+        .ticket-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .ticket-price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+        }
+
+        .ticket-features {
+            text-align: left;
+            margin-bottom: 2rem;
+            color: #666;
+        }
+
+        .ticket-features li {
+            margin-bottom: 0.8rem;
+            list-style: none;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .ticket-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--primary-cyan);
+            font-weight: bold;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
+            border-radius: 12px;
+            height: 250px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            max-width: 600px;
+            width: 90%;
+            position: relative;
+            animation: slideIn 0.3s ease;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 2rem;
+            cursor: pointer;
+            color: #666;
+            transition: color 0.3s;
+        }
+
+        .modal-close:hover {
+            color: var(--primary-blue);
+        }
+
+        .contact {
+            background: linear-gradient(135deg, var(--neutral-dark) 0%, #1a1a3e 100%);
+            color: var(--text-light);
+        }
+
+        .contact h2 {
+            color: var(--text-light);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .contact-item h3 {
+            color: var(--primary-cyan);
+            margin-bottom: 1rem;
+        }
+
+        .contact-item a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: var(--primary-cyan);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+
+        .social-link {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-cyan), var(--primary-blue));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: transform 0.3s;
+            font-size: 1.5rem;
+        }
+
+        .social-link:hover {
+            transform: translateY(-5px);
+        }
+
+        .faq {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f9f9f9;
+            transition: background 0.3s;
+        }
+
+        .faq-question:hover {
+            background: #f0f0f0;
+        }
+
+        .faq-question h4 {
+            margin: 0;
+            color: var(--text-dark);
+        }
+
+        .faq-toggle {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-blue);
+            font-size: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .faq-toggle.active {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s;
+            background: white;
+        }
+
+        .faq-answer.active {
+            max-height: 200px;
+        }
+
+        .faq-answer p {
+            padding: 0 1.5rem 1.5rem 1.5rem;
+            color: #666;
+        }
+
+        footer {
+            background: var(--neutral-dark);
+            color: var(--text-light);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero {
+                padding: 4rem 20px;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                height: 250px;
+            }
+
+            .themes-list {
+                grid-template-columns: 1fr;
+            }
+
+            section h2 {
+                font-size: 1.8rem;
+            }
+
+            .gallery-preview {
+                grid-template-columns: 1fr;
+            }
+
+            .ticket-card.vip {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">🚀 CCT 2026</div>
+                <nav id="nav">
+                    <a href="#home">Accueil</a>
+                    <a href="#about">À propos</a>
+                    <a href="#cities">Villes</a>
+                    <a href="#tickets">Billets</a>
+                    <a href="#gallery">Galerie</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Cameroun Crypto Tour</h1>
+            <p class="hero-tagline">De spectateur à acteur de la crypto</p>
+            <p class="hero-dates">2026 - Événement multiville</p>
+
+            <div class="cities-list">
+                <span class="city-badge">Yaoundé</span>
+                <span class="city-badge">Douala</span>
+                <span class="city-badge">Buea</span>
+                <span class="city-badge">Bafoussam</span>
+            </div>
+
+            <a href="https://iventily.com/eg07" class="btn">Réserver ma place</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>À propos de l'événement</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Le Cameroun Crypto Tour 2026</h3>
+                    <p>Un événement majeur dédié à la démocratisation de la crypto-monnaie et de la blockchain au Cameroun. Nous réunissons entrepreneurs, investisseurs et passionnés pour explorer les opportunités du digital.</p>
+
+                    <h3 style="margin-top: 2rem;">Thématiques abordées</h3>
+                    <div class="themes-list">
+                        <div class="theme-item">
+                            <div class="theme-icon">₿</div>
+                            <span>Crypto-monnaies</span>
+                        </div>
+                        <div class="theme-item">
+                            <div class="theme-icon">⛓</div>
+                            <span>Blockchain</span>
+                        </div>
+                        <div class="theme-item">
+                            <div class="theme-icon">📈</div>
+                            <span>Trading</span>
+                        </div>
+                        <div class="theme-item">
+                            <div class="theme-icon">💡</div>
+                            <span>DeFi</span>
+                        </div>
+                        <div class="theme-item">
+                            <div class="theme-icon">🧠</div>
+                            <span>Mindset</span>
+                        </div>
+                        <div class="theme-item">
+                            <div class="theme-icon">📱</div>
+                            <span>Marketing Digital</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    🎯
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cities">
+        <div class="container">
+            <h2>Villes & Salles</h2>
+            <div class="cities-grid">
+                <div class="city-card">
+                    <div class="city-image">🏢</div>
+                    <div class="city-card-content">
+                        <h3>Yaoundé</h3>
+                        <p><strong>Centre des Conférences du Plateau Melen</strong></p>
+                        <div class="city-date">15 - 17 Janvier 2026</div>
+                        <p>Venez découvrir les dernières tendances du marché crypto dans la capitale camerounaise.</p>
+                        <a href="https://iventily.com/eg07" class="btn btn-secondary">Réserver</a>
+                    </div>
+                </div>
+
+                <div class="city-card">
+                    <div class="city-image">🌊</div>
+                    <div class="city-card-content">
+                        <h3>Douala</h3>
+                        <p><strong>Hilton Douala</strong></p>
+                        <div class="city-date">22 - 24 Janvier 2026</div>
+                        <p>Une expérience inoubliable au cœur du port économique du Cameroun.</p>
+                        <a href="https://iventily.com/eg07" class="btn btn-secondary">Réserver</a>
+                    </div>
+                </div>
+
+                <div class="city-card">
+                    <div class="city-image">⛰</div>
+                    <div class="city-card-content">
+                        <h3>Buea</h3>
+                        <p><strong>Salle Polyvalente de Buea</strong></p>
+                        <div class="city-date">29 - 31 Janvier 2026</div>
+                        <p>Rejoignez-nous dans la ville de la technologie camerounaise.</p>
+                        <a href="https://iventily.com/eg07" class="btn btn-secondary">Réserver</a>
+                    </div>
+                </div>
+
+                <div class="city-card">
+                    <div class="city-image">🎪</div>
+                    <div class="city-card-content">
+                        <h3>Bafoussam</h3>
+                        <p><strong>Centre Culturel de Bafoussam</strong></p>
+                        <div class="city-date">05 - 07 Février 2026</div>
+                        <p>Participez à cet événement majeur dans la région de l'Ouest.</p>
+                        <a href="https://iventily.com/eg07" class="btn btn-secondary">Réserver</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tickets">
+        <div class="container">
+            <h2>Nos Billets</h2>
+            <div class="tickets-grid">
+                <div class="ticket-card">
+                    <h3>Billet Standard</h3>
+                    <div class="ticket-price">29 900 FCFA</div>
+                    <ul class="ticket-features">
+                        <li>Accès à l'événement</li>
+                        <li>Accès à toutes les conférences</li>
+                        <li>Documentation complète</li>
+                        <li>Networking avec les participants</li>
+                    </ul>
+                    <a href="https://iventily.com/eg07" class="btn">Acheter</a>
+                </div>
+
+                <div class="ticket-card vip">
+                    <div class="vip-badge">POPULAIRE</div>
+                    <h3>Billet VIP</h3>
+                    <div class="ticket-price">49 900 FCFA</div>
+                    <ul class="ticket-features">
+                        <li>Accès prioritaire à l'événement</li>
+                        <li>Accès à toutes les conférences</li>
+                        <li>Zone VIP exclusive</li>
+                        <li>Rencontre avec les intervenants</li>
+                        <li>Lunch et refreshments gratuits</li>
+                        <li>Certificat de participation</li>
+                    </ul>
+                    <a href="https://iventily.com/eg07" class="btn">Acheter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="container">
+            <h2>Galerie</h2>
+            <div class="gallery">
+                <div class="gallery-item" onclick="openModal(0)">📸</div>
+                <div class="gallery-item" onclick="openModal(1)">🖼</div>
+                <div class="gallery-item" onclick="openModal(2)">🌟</div>
+                <div class="gallery-item" onclick="openModal(3)">✨</div>
+                <div class="gallery-item" onclick="openModal(4)">🎨</div>
+                <div class="gallery-item" onclick="openModal(5)">🎭</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact & Informations</h2>
+
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h3>📞 Téléphone</h3>
+                    <a href="tel:+237653318127">+237 653 318 127</a>
+                </div>
+                <div class="contact-item">
+                    <h3>📧 E-mail</h3>
+                    <a href="mailto:camercryptotour@gmail.com">camercryptotour@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <h3>⏰ Support</h3>
+                    <p>Disponible 24/7</p>
+                </div>
+            </div>
+
+            <h3 style="text-align: center; margin-bottom: 2rem;">Suivez-nous</h3>
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/1QB5yb1Een/?mibextid=wwXIfr" class="social-link" title="Facebook">f</a>
+                <a href="https://whatsapp.com/channel/0029VbBxiSq6BIEcrimXyE3t" class="social-link" title="WhatsApp">W</a>
+            </div>
+
+            <h3 style="text-align: center; margin-top: 3rem; margin-bottom: 2rem;">Questions Fréquemment Posées</h3>
+            <div class="faq">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Quels sont les horaires de l'événement ?</h4>
+                        <div class="faq-toggle">▼</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Les événements se tiennent de 9h00 à 18h00 chaque jour. Les portes ouvrent à 8h30 pour l'accréditation des participants.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Comment accéder aux salles ?</h4>
+                        <div class="faq-toggle">▼</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Vous recevrez un e-mail de confirmation avec votre billet. Présentez simplement votre ticket (digital ou imprimé) à l'entrée de la salle.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Différence entre Standard et VIP ?</h4>
+                        <div class="faq-toggle">▼</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Le billet VIP offre l'accès à une zone exclusive, des refresh gratuits, et la possibilité de rencontrer les intervenants principaux. Le billet Standard donne accès à tous les événements et conférences.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Puis-je changer de ville ?</h4>
+                        <div class="faq-toggle">▼</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, vous pouvez assister à plusieurs éditions du tour. Contactez-nous pour les tarifs de groupe ou de passe multi-ville.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Cameroun Crypto Tour. Tous droits réservés.</p>
+        <p>De spectateur à acteur de la crypto</p>
+    </footer>
+
+    <div class="modal" id="modal" onclick="closeModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div style="font-size: 5rem; text-align: center; margin: 2rem 0;">🖼</div>
+            <p style="text-align: center; color: #666;">Cliquez en dehors pour fermer</p>
+        </div>
+    </div>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const nav = document.getElementById('nav');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                nav.classList.remove('active');
+            });
+        });
+
+        function toggleFaq(element) {
+            const answer = element.nextElementSibling;
+            const toggle = element.querySelector('.faq-toggle');
+
+            document.querySelectorAll('.faq-answer').forEach(a => {
+                if (a !== answer) {
+                    a.classList.remove('active');
+                }
+            });
+
+            document.querySelectorAll('.faq-toggle').forEach(t => {
+                if (t !== toggle) {
+                    t.classList.remove('active');
+                }
+            });
+
+            answer.classList.toggle('active');
+            toggle.classList.toggle('active');
+        }
+
+        function openModal(index) {
+            const modal = document.getElementById('modal');
+            modal.classList.add('active');
+        }
+
+        function closeModal(event) {
+            if (event && event.target.id !== 'modal') return;
+            const modal = document.getElementById('modal');
+            modal.classList.remove('active');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
+            } else {
+                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+        });
+    </script>
+</body>
+</html>
